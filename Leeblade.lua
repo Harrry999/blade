@@ -14,7 +14,7 @@ if _G.LeeTeleLoop then _G.LeeTeleLoop:Disconnect() _G.LeeTeleLoop = nil end
 if _G.KamuiConn then _G.KamuiConn:Disconnect() _G.KamuiConn = nil end
 
 local portalRemote = rs:WaitForChild("Remotes"):WaitForChild("UseContinuityPortal")
-local Correct_Key = "bl1212"
+local Correct_Key = "bl6583"
 local Link_Get_Key_VN = "https://link4m.com/pGpZ3H"
 local Link_Get_Key_EN = "https://loot-link.com/s?kQSRO40E"
 
